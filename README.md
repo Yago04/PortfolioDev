@@ -1,70 +1,120 @@
-# Getting Started with Create React App
+<!-- Banner opcional (troque o link pela sua imagem) -->
+<p align="center">
+  <img src="LINK-DA-SUA-IMAGEM-AQUI" width="100%" alt="Banner do Portfólio"/>
+</p>
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+<h1 align="center">🌐 Portfólio — Yago Ribeiro</h1>
 
-## Available Scripts
+<p align="center">Engenheiro de Software | Desenvolvedor Full Stack | Criador de soluções digitais</p>
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🔥 Badges
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+<p align="center">
+  <img src="https://img.shields.io/badge/Code-JavaScript-yellow?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Frontend-React-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Backend-Node.js-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Database-MySQL-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Language-PHP-purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Styling-TailwindCSS-06B6D4?style=for-the-badge" />
+</p>
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 👨‍💻 Sobre mim
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Sou **Yago Ribeiro de Oliveira**, Engenheiro de Software formado pela **Universidade Católica de Brasília (2024)**.  
+Tenho **1 ano e meio de experiência** como desenvolvedor Full Stack, criando soluções reais usando **PHP, JavaScript, React, Node.js, MySQL**, entre outras tecnologias.
 
-### `npm run build`
+Gosto de construir coisas, aprender rápido e buscar a minha melhor versão — tanto como profissional quanto pessoa.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### ✨ Interesses e objetivos:
+- 🧠 Me especializar como **Full Stack**
+- 🤖 Me aprofundar em **IA aplicada**
+- 🚀 Criar projetos inovadores e ganhar destaque profissional
+- 🎯 Aumentar presença no LinkedIn (certificados, projetos, artigos)
+- 💪 Evolução pessoal constante
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🛠️ Tecnologias
 
-### `npm run eject`
+### **Frontend**
+- React JS  
+- HTML / CSS  
+- JavaScript (ES6+)  
+- Bootstrap / Tailwind  
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### **Backend**
+- Node.js  
+- PHP  
+- Express  
+- MySQL  
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### **Ferramentas**
+- Git & GitHub  
+- Docker (aprendendo)  
+- Figma  
+- VS Code  
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 📂 Projetos em Destaque
 
-## Learn More
+### 🔹 **NutriChef – Plataforma de Receitas Inteligente**
+Aplicação para buscar, filtrar e personalizar receitas; inclui login, cadastro, filtros, grid de receitas e sistema de categorias.  
+**Tecnologias:** React, Node.js, Bootstrap.  
+🔗 *Link do repositório:* (adicione aqui)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 🔹 **Gasolina – Comparador de Preços**
+Ferramenta prática para comparação de preços e cálculos úteis para motoristas.  
+**Tecnologias:** React, APIs.  
+🔗 *Link do repositório:* (adicione aqui)
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### 🔹 **Sistema de Preferências – App Mobile**
+Aplicativo feito com React Native utilizando componentes como Switch, Slider e Picker.  
+🔗 *Link do repositório:* (adicione aqui)
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### 🔹 **Site Institucional – Sway**
+Site minimalista para empresa de softwares, automações e IA.  
+**Tecnologias:** React + Tailwind.  
+🔗 *Link do repositório:* (adicione aqui)
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 📝 Certificações & Artigos
 
-### Advanced Configuration
+🔖 *Liste aqui depois suas certificações e artigos publicados.*  
+Posso montar também uma versão formal e organizada desta seção.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+## 📞 Contato
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+📧 **E-mail:** coloque-aqui@seu-email.com  
+💼 **LinkedIn:** https://linkedin.com/in/SEU-USUARIO  
+🌐 **Portfólio Online:** (coloque o link quando subir seu site)
 
-### `npm run build` fails to minify
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 🚀 Como executar este portfólio
+
+```bash
+# Clone o repositório
+git clone https://github.com/seu-usuario/seu-portfolio.git
+
+# Acesse o diretório
+cd seu-portfolio
+
+# Instale as dependências
+npm install
+
+# Rode o projeto
+npm start

@@ -1,23 +1,26 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import Header from './components/Header';
+import Home from './components/Home';
+import About from './components/AboutSection';
+import Projects from './components/Projects';
+import Footer from './components/Footer';
+// (Você pode adicionar um componente de Contato depois)
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    // 'bg-dark-navy' é uma boa cor de fundo base
+    <div className="bg-dark-navy">
+      <Header />
+      
+      {/* O 'main' agrupa o conteúdo principal */}
+      <main>
+        <Home />
+        <About />
+        <Projects />
+        {/* <Contact /> */}
+      </main>
+      
+      <Footer />
     </div>
   );
 }
